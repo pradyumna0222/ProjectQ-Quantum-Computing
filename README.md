@@ -1,7 +1,5 @@
 # Project Q – Quantum Computing
 
-A day-by-day learning portfolio documenting foundational quantum-computing concepts, handwritten study notes, checkpoint exercises, and practical experiments.
-
 ## Learning log
 
 | Day | Topic | Materials |
