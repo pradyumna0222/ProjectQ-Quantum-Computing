@@ -1,7 +1,5 @@
 # Day 01 – Concept Summary
 
-These notes index the topics covered in the handwritten study pages. See [Handwritten-Notes.pdf](Handwritten-Notes.pdf) for the original work and diagrams.
-
 ## Classical bit and qubit
 
 - A classical bit represents either `0` or `1`.
@@ -11,10 +9,7 @@ These notes index the topics covered in the handwritten study pages. See [Handwr
 
 A qubit can be in a linear combination of the computational basis states:
 
-\[
-|\psi\rangle = \alpha|0\rangle + \beta|1\rangle,
-\qquad |\alpha|^2 + |\beta|^2 = 1.
-\]
+00,11,01,11
 
 The amplitudes determine the probabilities of the measurement outcomes.
 
@@ -34,6 +29,4 @@ Quantum amplitudes can reinforce or cancel one another. Quantum algorithms use g
 
 Entangled qubits have a joint state that cannot be described as independent states for each qubit. Their measurement outcomes can be correlated.
 
-## Further learning
 
-The Day 1 workbook introduces IBM Qiskit as a tool for learning and experimenting with quantum circuits.
