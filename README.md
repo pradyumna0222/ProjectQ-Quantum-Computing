@@ -21,6 +21,4 @@ ProjectQ-Quantum-Computing/
 └── Resources/
 ```
 
-## Purpose
 
-This repository is a personal record of the concepts studied and exercises completed during the Project Q learning programme. Handwritten notes are stored here as supporting study material; they do not need to be attached to LinkedIn posts.
